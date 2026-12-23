@@ -1,11 +1,11 @@
 {
-  "version": "0.1.14",
-  "lastBuildTime": "2026-12-21T15:31:39Z",
-  "assetsVersion": 35,
-  "jarUrl": "https://github.com/roysubs/HFTR/releases/download/v0.1.14/hftr.jar",
-  "jarSha256": "f542c7c82c6db5b92307b42730ef3a5541c62ed103911bd0272d714539e1c3bf",
-  "jarSig": "bd4b1ab6275577711bdaed3d5ffb1a665c0e8a6da3b8ce9cd82bc531338d8a1fdb08d1f181e82984a17e9e46558878b8f1ff45a85e47bc435284d4398c507e0b",
+  "version": "0.1.28",
+  "lastBuildTime": "2026-12-23T07:11:06Z",
+  "assetsVersion": 36,
+  "jarUrl": "https://github.com/roysubs/HFTR/releases/download/v0.1.28/hftr.jar",
+  "jarSha256": "95ce2b407760840072f9121e9affd67bd3ba822219a3db48282d598992081018",
+  "jarSig": "5ab8e2305ae604ef246f07ab965efc8961f174f7a38a883d9226cf76ebce965b538548a5651ded5517831a90b35bfa8e9d0e79cee20fa53587a1bbbd7f7fdb02",
   "signKey": "302a300506032b657003210028f1c3faf2d154bcfe005002cfdbf61d1ea0d274d8675558a4c22d79c1ed3b02",
-  "fullVersion": "0.1.14",
-  "fullJarSig": "bd4b1ab6275577711bdaed3d5ffb1a665c0e8a6da3b8ce9cd82bc531338d8a1fdb08d1f181e82984a17e9e46558878b8f1ff45a85e47bc435284d4398c507e0b"
+  "fullVersion": "0.1.28",
+  "fullJarSig": "5ab8e2305ae604ef246f07ab965efc8961f174f7a38a883d9226cf76ebce965b538548a5651ded5517831a90b35bfa8e9d0e79cee20fa53587a1bbbd7f7fdb02"
 }
